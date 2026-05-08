@@ -1,0 +1,82 @@
+2026-05-04 15:22:54.939: [INFO] VisibilityChanged: 0
+2026-05-04 15:22:54.985: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 0
+2026-05-04 15:22:54.986: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 0
+2026-05-04 15:22:54.988: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 0
+2026-05-04 15:22:54.989: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 0
+2026-05-04 15:22:54.991: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 0
+2026-05-04 15:22:54.992: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 0
+2026-05-04 15:22:54.993: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 0
+2026-05-04 15:22:54.995: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 0
+2026-05-04 15:22:54.996: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 0
+2026-05-04 15:22:54.997: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 0
+2026-05-04 15:22:54.998: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 0
+2026-05-04 15:22:55.000: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 0
+2026-05-04 15:22:55.013: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-05-04 15:22:55.013: [INFO] OnDoneLoading sync enabled: 0
+2026-05-04 15:22:55.085: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 0
+2026-05-04 15:22:57.436: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 0
+2026-05-04 15:22:57.442: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 3
+2026-05-04 15:22:57.445: [INFO] Primary account changed.
+2026-05-04 15:22:57.445: [INFO] OnPrimaryAccountChanged PrimaryAccountChangeEvent::Type::kSet
+2026-05-04 15:22:57.452: [INFO] RecordSyncInitDuration has_sync_been_enabled: 0 state: 3
+2026-05-04 15:23:00.686: [INFO] Sync initialization duration: 3060ms
+2026-05-04 15:43:18.329: [INFO] VisibilityChanged: 0
+2026-05-04 15:43:18.391: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-05-04 15:43:18.391: [INFO] OnDoneLoading sync enabled: 1
+2026-05-04 15:43:29.623: [INFO] Sync initialization duration: 1306ms
+2026-05-06 14:51:26.755: [INFO] VisibilityChanged: 0
+2026-05-06 14:51:26.833: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-05-06 14:51:26.833: [INFO] OnDoneLoading sync enabled: 0
+2026-05-06 14:51:29.185: [INFO] Primary account changed.
+2026-05-06 14:51:29.185: [INFO] OnPrimaryAccountChanged PrimaryAccountChangeEvent::Type::kSet
+2026-05-06 14:51:32.064: [INFO] Sync initialization duration: 5227ms
+2026-05-07 13:50:04.565: [INFO] VisibilityChanged: 0
+2026-05-07 13:50:04.617: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-05-07 13:50:04.617: [INFO] OnDoneLoading sync enabled: 1
+2026-05-07 13:50:16.439: [INFO] Sync initialization duration: 1241ms
+2026-05-08 01:44:19.569: [INFO] VisibilityChanged: 0
+2026-05-08 01:44:19.625: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-05-08 01:44:19.625: [INFO] OnDoneLoading sync enabled: 0
+2026-05-08 01:44:20.609: [INFO] Primary account changed.
+2026-05-08 01:44:20.609: [INFO] OnPrimaryAccountChanged PrimaryAccountChangeEvent::Type::kSet
+2026-05-08 01:44:23.884: [INFO] Sync initialization duration: 4256ms
+2026-05-08 02:51:53.605: [INFO] VisibilityChanged: 0
+2026-05-08 02:51:53.663: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-05-08 02:51:53.663: [INFO] OnDoneLoading sync enabled: 1
+2026-05-08 02:52:14.254: [INFO] Sync initialization duration: 10660ms
+2026-05-08 07:40:53.957: [INFO] VisibilityChanged: 0
+2026-05-08 07:40:54.023: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-05-08 07:40:54.023: [INFO] OnDoneLoading sync enabled: 0
+2026-05-08 07:40:55.630: [INFO] Primary account changed.
+2026-05-08 07:40:55.630: [INFO] OnPrimaryAccountChanged PrimaryAccountChangeEvent::Type::kSet
+2026-05-08 07:41:54.713: [INFO] Sync initialization duration: 60686ms
+2026-05-08 08:06:00.642: [INFO] VisibilityChanged: 0
+2026-05-08 08:06:00.709: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-05-08 08:06:00.709: [INFO] OnDoneLoading sync enabled: 1
+2026-05-08 08:06:18.896: [INFO] Sync initialization duration: 8830ms
+2026-05-08 08:09:39.240: [INFO] VisibilityChanged: 0
+2026-05-08 08:09:39.290: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-05-08 08:09:39.290: [INFO] OnDoneLoading sync enabled: 0
+2026-05-08 08:09:40.112: [INFO] Primary account changed.
+2026-05-08 08:09:40.112: [INFO] OnPrimaryAccountChanged PrimaryAccountChangeEvent::Type::kSet
+2026-05-08 08:09:50.610: [INFO] Sync initialization duration: 11318ms
+2026-05-08 08:18:58.420: [INFO] VisibilityChanged: 0
+2026-05-08 08:18:58.481: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-05-08 08:18:58.481: [INFO] OnDoneLoading sync enabled: 1
+2026-05-08 08:19:11.225: [INFO] Sync initialization duration: 3246ms
+2026-05-08 08:38:23.598: [INFO] VisibilityChanged: 0
+2026-05-08 08:38:23.672: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-05-08 08:38:23.672: [INFO] OnDoneLoading sync enabled: 0
+2026-05-08 08:38:24.451: [INFO] Primary account changed.
+2026-05-08 08:38:24.451: [INFO] OnPrimaryAccountChanged PrimaryAccountChangeEvent::Type::kSet
+2026-05-08 08:38:26.800: [INFO] Sync initialization duration: 3124ms
+2026-05-08 09:17:04.504: [INFO] VisibilityChanged: 0
+2026-05-08 09:17:04.564: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-05-08 09:17:04.564: [INFO] OnDoneLoading sync enabled: 1
+2026-05-08 09:17:17.903: [INFO] Sync initialization duration: 3415ms
+2026-05-08 11:00:20.462: [INFO] VisibilityChanged: 0
+2026-05-08 11:00:20.515: [INFO] BookmarkModelLoaded, ids_reassigned: 0
+2026-05-08 11:00:20.515: [INFO] OnDoneLoading sync enabled: 0
+2026-05-08 11:00:21.514: [INFO] Primary account changed.
+2026-05-08 11:00:21.514: [INFO] OnPrimaryAccountChanged PrimaryAccountChangeEvent::Type::kSet
+2026-05-08 11:00:28.344: [INFO] Sync initialization duration: 7825ms
